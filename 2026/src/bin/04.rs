@@ -27,18 +27,15 @@ fn solve_code(code: &[u8]) -> u64 {
 }
 
 pub fn part_one(input: &str) -> Option<u64> {
-    let mut total = 0;
-
-    for line in input.lines() {
-        let line = line.trim();
-        if line.is_empty() {
-            continue;
-        }
-
-        total += solve_code(line.as_bytes());
-    }
-
-    Some(total)
+    Some(
+        input
+            .lines()
+            .filter_map(|line| {
+                let line = line.trim();
+                (!line.is_empty()).then(|| solve_code(line.as_bytes()))
+            })
+            .sum(),
+    )
 }
 
 pub fn part_two(input: &str) -> Option<u64> {
