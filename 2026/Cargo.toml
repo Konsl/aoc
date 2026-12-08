@@ -24,9 +24,13 @@ test_lib = []
 # Template dependencies
 chrono = { version = "0.4.38", optional = true }
 dhat = { version = "0.3.3", optional = true }
+elsa = "1.11.2"
+integer-sqrt = "0.1.5"
 itertools = "0.15.0"
 petgraph = "0.8.3"
 pico-args = "0.5.0"
+regex = "1.13.2"
 tinyjson = "2.5.1"
+z3 = "0.25.0"
 
 # Solution dependencies
