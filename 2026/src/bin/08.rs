@@ -1,5 +1,3 @@
-use integer_sqrt::IntegerSquareRoot;
-
 advent_of_code::solution!(8);
 
 fn parse_input(input: &str) -> (Vec<u8>, usize, usize) {
@@ -35,7 +33,7 @@ fn parse_input(input: &str) -> (Vec<u8>, usize, usize) {
 
 fn sample_seed(seed: &[u8], mut index: usize) -> u8 {
     while index >= seed.len() {
-        let segment = ((8 * (index - seed.len()) + 1).integer_sqrt() - 1) / 2;
+        let segment = ((8 * (index - seed.len()) + 1).isqrt() - 1) / 2;
 
         let segment_start = (segment * (segment + 1)) / 2;
         let segment_length = segment + 1;
